@@ -1,0 +1,19 @@
+# SECTION 01 — Intro / cold open
+# TARGET: ~40 seconds
+# ON SCREEN:
+#   Start on the Heroes tab with a champion selected, gear visible.
+#   At "finds gear combinations", cut to the optimizer results.
+#   At "runs the boring parts", cut to Daily Routine mid-run with the log scrolling.
+#   At "here's everything", slowly scroll the sidebar top to bottom.
+# ---
+This is RSL Companion. It's a free desktop app for Raid Shadow Legends that does three things.
+
+It reads your real account, so it knows every champion and every piece of gear you own.
+
+It finds gear combinations you would never find by hand, using your whole collection at once.
+
+And it runs the boring parts for you. Doom Tower, Arena, dungeon keys, food levelling.
+
+In this video I'll walk through every section of the app, starting from a clean install. If you already have it running, the chapter markers below will get you where you need to go.
+
+One thing before we start. This is a third party tool, and Plarium's terms of service don't allow tools like this. There is real risk to your account. I'm not going to pretend otherwise, so go in knowing that.

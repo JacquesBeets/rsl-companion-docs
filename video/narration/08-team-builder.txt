@@ -1,0 +1,17 @@
+# SECTION 08 — Team Builder
+# TARGET: ~50 seconds
+# ON SCREEN:
+#   Team Builder tab. Show the folders collapsed, then expand Main Bosses.
+#   Point out champion counts under each team name.
+#   Click + Team and + Folder to show they exist.
+#   Then CUT TO Daily Routine and open a team dropdown, so the connection is obvious.
+# ---
+Team Builder is where you save named teams and file them into folders.
+
+This looks like a small feature, but it's a prerequisite for the automations, so don't skip it. Every team dropdown in Daily Routine reads from this list. If you haven't saved teams here, your automations have nothing to equip.
+
+Folders match the content you actually run. Doom Tower, dungeons, Arena, main bosses, faction wars, farming, siege. Nothing forces those names. They're whatever you make them.
+
+One piece of advice on naming. These names are what you'll be picking from in a dropdown months later, with no other context. Names that say what the team is for beat names that say who's in it. And if you keep several versions of the same fight, put the difference in the name. Chimera Nightmare and Chimera Nightmare Auto tells you instantly which one is safe to leave running unattended.
+
+Team Builder saves which champions are in a team. It doesn't gear them. Build them with the optimizer first, lock them, then save the team.

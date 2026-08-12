@@ -1,0 +1,19 @@
+# SECTION 13 — Close
+# TARGET: ~45 seconds
+# ON SCREEN:
+#   Settings tab briefly (hardware picker).
+#   Then the sidebar version label showing "update ready", if you can stage it.
+#   Finish on the docs site in a browser, scrolling the troubleshooting page.
+#   End card with the docs URL and the releases URL.
+# ---
+A few last things.
+
+Settings applies to the whole machine, and right now it holds one option, which processor the optimizer searches on.
+
+The app updates itself. It checks for new releases in the background and applies them next time you restart, so you'll see update ready next to the version number when one is waiting. If an app update also ships a newer in-game mod, you'll get that gold banner again. Close Raid, update the mod, restart the game.
+
+If anything goes wrong, there's a documentation site with a troubleshooting page that lists every message the app can show and what to do about it. The link is in the description. That's the fastest way to unstick yourself, and it saves you asking.
+
+That's the whole app. If you only take three things away, make them these. Lock your finished champions so the optimizer can't strip them. Read a sell file before you apply it. And don't touch the game while an automation is running.
+
+Thanks for watching.

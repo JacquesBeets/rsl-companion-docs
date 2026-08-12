@@ -1,0 +1,36 @@
+# SECTION 09 — Daily Routine
+# TARGET: ~115 seconds
+# ON SCREEN:
+#   Daily Routine tab. Show the Manual / Today's Quests tabs.
+#   Zoom the Master Run checklist. Tick a couple of automations.
+#   Point at a step showing DONE and one showing ERRORED — read the error reason.
+#   Pan the run log while it's scrolling.
+#   Scroll down through the individual cards.
+#   On Doom Tower Boss, expand the four per-boss team dropdowns — this is the detail shot.
+#   Optionally: press Run on ONE cheap automation and cut to the game doing it.
+# ---
+Daily Routine is where the long automations live. This is the Doom Tower, Arena, Iron Twins part of the app.
+
+Two tabs. Manual, for the automations themselves, and Today's Quests, for what the game is asking of you today.
+
+At the top is Master Run. This chains together the automations you tick, and resets to Bastion between every single step, so each one starts from a known place instead of wherever the last one left the game. Tick what you want, then Run all.
+
+Ten automations are available. Iron Twins farm. Farm campaign. Dungeon farm. Doom Tower climb. Doom Tower boss. Doom Tower boss farm. Arena play, classic. Tag team arena, three versus three. Sand Devil farm. And Phantom Shogun farm.
+
+As it runs, every step shows its own state. Pending, done, or errored with a short reason attached. Notice that a failed step doesn't hide itself. It stays on screen and tells you why it stopped, which is what you want when you come back to a run that didn't finish.
+
+On the right is the run log, narrating what's happening live. Which team it equipped, which dialogs it dismissed, which screen it opened.
+
+Below Master Run, every automation also has its own card, with its own Run button and a plain description of exactly what it will do. Read those once before you trust any of them with your keys.
+
+Doom Tower Climb spends gold keys climbing Hard floors, dropping to Normal once Hard is fully cleared for the cycle. It stops at the next boss floor, or on a loss. There's an override box if you want to force a starting floor instead of the one it detects.
+
+Doom Tower Boss clears the next unlocked boss floor with a gold key. Because the boss rotates, this card takes a team per boss. Bommal, Borgoth, Griffon and Astaranyx, each with its floor tiers listed.
+
+Doom Tower Boss Farm silver key farms a rotation boss at its highest unlocked Hard floor.
+
+And Iron Twins Farm burns your daily keys on the highest stage you've unlocked, through multi battle.
+
+Anything without a team assigned will fight with whatever your champions happen to be wearing, which is rarely what you want against a boss.
+
+Runs stop on a loss, when energy or keys run out, or if there's an unclaimed reward blocking the way. If you cancel, that stops anything further from starting, but a battle already running inside the game will play itself out.

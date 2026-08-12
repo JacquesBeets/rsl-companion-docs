@@ -1,0 +1,35 @@
+# SECTION 11 — Sell Files
+# TARGET: ~95 seconds
+# ON SCREEN:
+#   Sell Files tab. Show the file list with rule counts.
+#   Open a compiled file. Zoom the rule rows so KEEP / SELL badges are readable.
+#   Point at rule zero, the KEEP rule, then the SELL rules below it.
+#   Toggle a rule OFF and back ON.
+#   Show + Import and + New.
+#   CUT to Artifacts tab, lock a piece, come back. Make the safety point visually.
+#   Show Recycle Bin / Recently Sold at the end.
+#   DO NOT actually sell on camera unless you've prepared a throwaway selection.
+# ---
+Sell Files. This one deserves your full attention, because selling gear cannot be undone.
+
+A sell file is an ordered list of rules that says which gear to keep and which to sell. You can import one that somebody else wrote, or build your own.
+
+On the left is every sell file you have, each showing how many rules it holds. Files with thousands of rules are completely normal. The ready made community files are big.
+
+Open one and you get the rules. Each is numbered and tagged either keep or sell.
+
+The order matters more than anything else here, because the rules are evaluated top to bottom. Look at rule zero. That's a broad keep rule, and because it sits at the top, it protects gear from every sell rule underneath it. That's how you build a safety net into a file, rather than bolting one on afterwards.
+
+Every rule has an on switch, so you can disable one without deleting it. That's the fastest way to work out what a single rule is actually responsible for.
+
+Now, three things protect you, and they work best together.
+
+First, lock gear you want to keep. Locks are respected by the sell tooling. You do that over in the Artifacts tab, and it takes seconds.
+
+Second, disable any rule you don't fully understand, instead of hoping.
+
+Third, the recycle bin records what was sold, so you can review a run afterwards.
+
+Here's how I'd approach a file you didn't write yourself. Import it, then read the rules top to bottom. Switch off anything you don't understand. Lock the gear you know you want. Then apply, and check the recycle bin and the recently sold tab straight afterwards.
+
+And keep this in mind. A file written for an endgame account will happily sell gear that a mid game account still needs. Treat an imported sell file as a starting point, not as an authority.

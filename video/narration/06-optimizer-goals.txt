@@ -1,0 +1,32 @@
+# SECTION 06 — Gear optimizer, part one: Goals
+# TARGET: ~95 seconds
+# ON SCREEN:
+#   From a champion, click Optimize Gear.
+#   Land on Goals. Point out the four tabs across the top.
+#   Set priorities live: click SPD to 6, HP to 5, DEF to 4. Leave others at 0.
+#   Type a Min value into SPD. Then show a Max.
+#   Switch to Damage mode. Show the ability dropdown opening.
+#   Show C.Rate seeded to 100.
+#   Switch back to Priority.
+# ---
+Now the part most people came for. From a champion, click Optimize Gear.
+
+There are four tabs. Goals, Sets, Glyphs and Settings. Goals is where the real decisions happen.
+
+It opens in Priority mode. You give each stat a priority from zero to six, where six is the highest and zero means ignore it completely. Ties are fine. Several stats can sit at six.
+
+Next to the priorities are two columns, Min and Max. These are hard limits, and they behave very differently from priorities. A Min is a floor the build must reach. Use it for real breakpoints. A speed tune. An accuracy requirement for a dungeon. A survivability floor.
+
+Be careful here, because this is where most bad results come from. A minimum is a hard requirement. Any build that misses it gets thrown away. Stack three or four aggressive minimums and you can rule out every combination you own, and the optimizer will hand you nothing useful. If your results come back empty or disappointing, relax the minimums before you change anything else.
+
+Max is the opposite. It caps a stat. That's for when you want to hit a speed breakpoint exactly, rather than pour everything into going faster than you need.
+
+Now the other mode. Damage.
+
+Damage mode maximizes expected damage per hit, instead of you weighting stats by hand. The priority column disappears, and you get an ability dropdown instead. Pick the ability, and the optimizer works out which stat that ability's damage actually scales from.
+
+It also makes some decisions for you. Crit Rate gets seeded to a hundred percent minimum, which you can lower if you want. Crit Damage and the scaling stat get pushed hard. And damage sets get preferred.
+
+You can still set Min and Max floors underneath. That's how you keep a damage build fast enough, or alive enough, to actually matter.
+
+Simple rule. Use Priority for supports, tanks, and anything with a speed tune. Use Damage for nukers, where more damage genuinely is the whole goal.

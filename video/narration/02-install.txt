@@ -1,0 +1,27 @@
+# SECTION 02 — Install
+# TARGET: ~80 seconds
+# ON SCREEN:
+#   Browser on the GitHub releases page. Highlight RSLCompanion-win-Setup.exe.
+#   Show the download, then double-click it.
+#   SmartScreen appears -> pause on it -> click More info -> Run anyway.
+#   Installer runs. App launches.
+#   UAC prompt: you CANNOT screen record this (Windows blocks it).
+#     Cut to a still image or a title card here. The narration covers the gap.
+#   Dashboard opens with the gold mod banner visible. Zoom on the banner.
+#   Close Raid, click Install mod, show the success message, restart Raid.
+# ---
+Installing takes about five minutes, and three things will interrupt you. All three are normal.
+
+Start on the releases page. There's a link in the description. Download the file called R S L Companion win Setup dot e x e. Ignore the other files. Those are what the app uses to update itself.
+
+Run it, and Windows will probably show a blue box saying it protected your PC. This is the first interruption. It appears because the installer isn't code signed, and a signing certificate costs money every year. It is not a virus warning. It means Windows doesn't recognise the publisher. Click More info, then Run anyway. If you'd rather check the file first, upload it to VirusTotal.
+
+The installer has no options. It just runs.
+
+The second interruption is a Windows admin prompt. Click Yes. The app needs this because Raid itself runs with admin rights, and Windows won't let a normal program read an elevated one. Without it, nothing works. You'll see this prompt every time you launch, and that's expected.
+
+The third interruption is this gold banner at the top of the dashboard. It's asking to install the in-game mod. The mod is already bundled with the app, so there's nothing extra to download. It's the piece that lets the Companion press buttons inside Raid.
+
+Close Raid completely first, because Windows locks these files while the game is running. If Raid is open, the button will say Close Raid first and stay disabled. Once the game is closed, click Install mod, then start Raid again.
+
+The first launch after installing will be slow. The mod builds a compatibility layer from your own copy of the game. That only happens once.

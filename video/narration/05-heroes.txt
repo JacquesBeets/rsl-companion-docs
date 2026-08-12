@@ -1,0 +1,24 @@
+# SECTION 05 — Heroes
+# TARGET: ~60 seconds
+# ON SCREEN:
+#   Heroes tab. Show the Legendary/Epic/Rare/Vaults summary tiles.
+#   Type in the filter box to find a champion.
+#   Select a well-geared champion. Pan the stats row.
+#   Toggle Total / Gear so the difference is visible.
+#   Hover one gear card so substats and roll counts are readable — zoom in here.
+#   Scroll to the relic, then to Builds.
+#   Click Gear Locked to show it toggle. Click Share and show the image landing.
+# ---
+The Heroes tab is your roster, with a summary across the top. Legendary, Epic and Rare counts, and how many champions are sitting in vaults.
+
+Filter by name to find someone, then select them.
+
+The stats row is the important part. These aren't estimates. These are the numbers the game itself calculates, so they match what you'd read off the champion screen in Raid. This toggle switches between the finished totals and just the contribution coming from gear.
+
+Below that is every equipped piece, one card per slot. Each card shows the main stat, then the substats, with roll counts in brackets. Two in brackets next to a substat means two rolls went into it. Empty slots show as placeholders, so a missing piece is obvious at a glance.
+
+Then accessories, and the relic if the champion has one equipped.
+
+At the bottom, Builds. Save current build takes a snapshot of whatever they're wearing right now, so you can experiment and get back to where you were.
+
+Two buttons worth knowing. Share renders the whole build as an image straight to your clipboard, ready to paste into Discord. And Gear Locked protects this champion. A locked champion's gear is never borrowed when you optimize somebody else. Lock your finished builds as you go, otherwise a later optimization will quietly take their boots.

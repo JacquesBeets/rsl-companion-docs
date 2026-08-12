@@ -1,0 +1,16 @@
+# SECTION 03 — Dashboard tour
+# TARGET: ~50 seconds
+# ON SCREEN:
+#   Full dashboard. Hover down the sidebar items one at a time as they're named.
+#   At "account card", zoom the bottom-left corner showing name, level, power, status dot.
+#   At "close button", click the X, show it going to tray, click the tray icon to restore.
+# ---
+Here's the dashboard. Everything happens in this one window.
+
+Down the left is the sidebar. Shard Tracker for your pulls. Heroes for your roster. Artifacts for your gear. Team Builder for saved teams. Manual Farm for food and dungeon runs. Daily Routine for the long automations. P V E Records for battle history. Sell Files for clearing out gear. And Settings.
+
+At the bottom of the sidebar is your account card. Your name, your level, your power, and a small status dot. If that dot is lit and your name is showing, the app is connected to the running game. If it says Offline, either Raid isn't running, or you declined the admin prompt.
+
+Keep Raid open while you use this. The Companion reads the live game, so with the game closed, most of this stops updating.
+
+One thing that catches people out. The close button doesn't quit the app. It sends it to the system tray so background work keeps going. Click the tray icon to bring it back, and use the tray menu when you actually want to quit.

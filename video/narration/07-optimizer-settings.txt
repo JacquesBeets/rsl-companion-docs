@@ -1,0 +1,44 @@
+# SECTION 07 — Gear optimizer, part two: Sets, Glyphs, Settings, and running it
+# TARGET: ~110 seconds
+# ON SCREEN:
+#   Click Sets. Show the 2/4/9-piece and Accessory groupings.
+#   Click Glyphs briefly.
+#   Click Settings. Walk down the list as each is named — hover each row.
+#   Toggle "Include gear on other heroes" off, then on.
+#   Show the gear-locked champions list.
+#   Point at Search depth options, then Hardware.
+#   Click Optimize. LET IT RUN in real time.
+#   Show the result cards. Compare two.
+#   Apply one. Cut to Raid showing the gear actually equipped — this is the money shot.
+# ---
+Quickly through the other tabs.
+
+Sets lets you require specific gear sets, grouped by how many pieces they need. Two piece, four piece, nine piece, and accessory sets. Every requirement you add narrows the search, so be sparing. If you demand a set you only own three good pieces of, the optimizer is forced to use those pieces no matter what it costs you elsewhere, and you'll get a worse build than if you'd left it open.
+
+Glyphs lets you score gear as though glyph upgrades were already applied, so you can see what a piece would be worth after you invest in it.
+
+Settings is where you control what the optimizer is allowed to touch.
+
+Minimum level ignores gear below an upgrade level. Raising this cuts an enormous amount of noise.
+
+Result diversity controls how different the returned builds have to be from each other. Turn it up and you get genuinely different options instead of four near-identical variations.
+
+Include gear on other heroes is the big one. Turn it off and it only uses spare gear. Turn it on and it will strip your other champions. Gear-locked champions are always excluded either way, and they're listed right here so you can see who's protected.
+
+Include equipped artifacts decides whether this champion's own current gear is a candidate.
+
+Stay near minimums, when it's on, sits right on your Min floors and pours everything spare into your priority stats. Turn it off and free stats are allowed to run above their minimum, which usually means more survivability.
+
+Then two projection settings. Treat artifacts as max level shows each piece's main stat as if it were fully upgraded, leaving substats alone. Treat artifacts as max ascended does the same for the ascension bonus. Both of these show you what gear could become, not what it is right now, so builds you find with them switched on assume investment you haven't made yet. They're planning tools.
+
+Search depth is how hard it looks. Deeper is slower and usually better.
+
+And Hardware. It'll use your graphics card if you have a supported one, and it falls back to the processor on its own if the graphics search can't start, so you never lose a build to a hardware problem.
+
+Now hit Optimize.
+
+The results come back as cards you can compare side by side. When you find one you like, apply it, and the Companion equips the whole thing inside the game for you.
+
+It checks every single piece as it goes, and if something doesn't match what it expected, it stops instead of carrying on. A stopped equip is a safety feature, not a failure.
+
+One thing that trips people up. If you have an unclaimed battle result waiting in Raid, equipping won't start. Jump into the game, dismiss whatever's waiting, and try again.

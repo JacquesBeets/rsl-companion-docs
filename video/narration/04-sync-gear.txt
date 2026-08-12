@@ -1,0 +1,20 @@
+# SECTION 04 — Filling your inventory
+# TARGET: ~55 seconds
+# ON SCREEN:
+#   Artifacts tab showing EMPTY (or sidebar badge at 0) if you can stage that.
+#     If you can't show it empty, say so on screen with a text overlay instead.
+#   Click Sync Gear. Let it run the full ~15s in real time — do not cut it.
+#   Zoom the "+N · −N" flash when it lands.
+#   Then scroll the filled inventory.
+# ---
+When you first install, the Artifacts tab is empty. Nothing is broken.
+
+Raid doesn't keep your gear collection on your computer. The servers only send it when the game needs it, and the game forgets it afterwards. So there's no file to read. The Companion has to catch that data while the game is holding it, which is why filling your inventory is a deliberate action instead of something that just happens.
+
+Make sure Raid is running and your account name is showing. Then open Artifacts and click Sync Gear, top right.
+
+I'm leaving this running in real time so you can see how long it takes. It walks your entire collection through the in-game mod. On a big account, about three and a half thousand pieces, it takes roughly fifteen seconds. Leave the game alone while it runs.
+
+When it finishes you get a small flash next to the button, showing how many pieces were added or updated, and how many were dropped because you don't own them any more.
+
+That's stored locally now, so it survives restarts. You don't do this every session. Run it again after anything that changed your collection a lot. A long farming session, a mass sell, a batch of upgrades. Equipping gear through the Companion keeps itself up to date automatically.

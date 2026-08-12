@@ -1,0 +1,28 @@
+# SECTION 10 — Manual Farm
+# TARGET: ~70 seconds
+# ON SCREEN:
+#   Manual Farm tab. Toggle Content between Campaign and Dungeon.
+#   Set Difficulty / Chapter / Stage dropdowns.
+#   Add a carry via + Pick.
+#   Show the fodder panel: star filters, All/Collection/Vault/Reserve, Auto-fill.
+#   Auto-fill the queue, then drag one entry to reorder.
+#   Zoom the energy refill row and the max gem refills box.
+#   Press Start and cut to the game running it.
+# ---
+Manual Farm does two jobs. It auto-levels a batch of food champions on campaign, or it loot farms a dungeon with a fixed team.
+
+Note that Doom Tower and Arena are not here. Those are in Daily Routine.
+
+The Content switch at the top picks between campaign and dungeon.
+
+For campaign, choose difficulty, chapter and stage. The app tells you the usual trade-off right underneath. Twelve three is the classic cheap and fast experience run. Twelve six gives more experience per battle but costs more energy.
+
+Carries are the champions doing the actual killing. You can pick up to four, and every carry slot you use is one fewer food slot. The app shows you that split as you go.
+
+Then the food queue. Pick your fodder from the cards on the right and they drop into the queue. You can filter by star rating, and by where the champion lives. Everything, your collection, the vault, or the reserve. Auto-fill will populate the queue for you.
+
+Worth remembering, a champion's level cap is ten times its star rating. So two star food stops at level twenty, four star stops at forty. The queue respects that. A piece of food leaves the queue when it hits its own cap.
+
+Down at the bottom is energy. Auto refill keeps a run going, and you choose the source. Free pods first, then gems, is the sensible default. Max gem refills per run caps what it will spend. Check that number before you start something long, because the gem cost climbs with every refill in a day. Free pods are unlimited and don't count against the cap.
+
+Then Start. And leave the game alone while it's running. Clicking around inside Raid while automation is driving it is the fastest way to derail a run.
