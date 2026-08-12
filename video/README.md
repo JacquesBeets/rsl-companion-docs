@@ -51,21 +51,21 @@ All free:
 
 ## Voice
 
-`render.ps1` defaults to `en-US-BrianMultilingualNeural` at `-4%` rate — casual,
-sincere, and slowed slightly because narration over UI footage reads better a touch
-under conversational speed.
+**The chosen narrator is `en-US-AndrewMultilingualNeural`** — warm and authoritative —
+at `-4%` rate, slowed slightly because narration over UI footage reads better a touch
+under conversational speed. That's the `render.ps1` default; don't change it without
+re-rendering every section, since a mid-video voice change is jarring.
 
 ```powershell
-.\render.ps1 -Voice en-ZA-LukeNeural -Rate "-8%"
+.\render.ps1                                       # all sections, Andrew
 .\render.ps1 -Only 06                              # re-render one section
+.\render.ps1 -Voice en-ZA-LukeNeural -Rate "-8%"   # audition an alternative
 edge-tts --list-voices                             # all 300+
 ```
 
-Worth auditioning: `en-US-AndrewMultilingualNeural` (warm, authoritative),
+Also auditioned: `en-US-BrianMultilingualNeural` (casual, sincere),
 `en-US-EmmaMultilingualNeural` (clear, cheerful), `en-GB-RyanNeural`,
 `en-ZA-LukeNeural`.
-
-Keep the voice identical across sections — a mid-video voice change is jarring.
 
 :::note
 `edge-tts` reaches Microsoft's Edge read-aloud service. It's free, needs no key, and

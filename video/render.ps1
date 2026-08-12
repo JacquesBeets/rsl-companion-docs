@@ -19,7 +19,7 @@
 [CmdletBinding()]
 param(
     # Any voice from `edge-tts --list-voices`.
-    [string]$Voice = 'en-US-BrianMultilingualNeural',
+    [string]$Voice = 'en-US-AndrewMultilingualNeural',
 
     # Slower than default reads better over UI footage. Format: "-8%" / "+5%".
     [string]$Rate = '-4%',

@@ -16,4 +16,10 @@ And it runs the boring parts for you. Doom Tower, Arena, dungeon keys, food leve
 
 In this video I'll walk through every section of the app, starting from a clean install. If you already have it running, the chapter markers below will get you where you need to go.
 
-One thing before we start. This is a third party tool, and Plarium's terms of service don't allow tools like this. There is real risk to your account. I'm not going to pretend otherwise, so go in knowing that.
+Before we start, let's deal with the question everybody asks first.
+
+Yes, this is a third party tool, and no, Plarium's terms of service don't officially allow them.
+
+But let's be realistic about what that actually means in practice. Third party tools are completely standard in this game. Hell Hades' optimizer and RSL Helper have been used by a huge part of the playerbase for years, and I'm not aware of anyone being banned for using them. For most serious players, tools like these are simply part of how the game gets played.
+
+RSL Companion sits in that same category. So go in with your eyes open, make your own call, and let's get into it.
