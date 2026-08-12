@@ -31,6 +31,8 @@ through the in-game mod — for a large account (around 3,500 pieces) expect rou
 When it finishes you'll see a short flash like `+3512 · −4` next to the button: how many
 pieces were added or updated, and how many were dropped because you no longer own them.
 
+![The Artifacts tab after a sync, with the cached count in the header](../../../assets/screenshots/artifacts.jpg)
+
 :::caution[The mod has to be installed]
 Sync Gear works through the in-game automation mod. If you skipped that step during
 [install](../install/), or the gold *"mod not installed"* banner is showing, sync will

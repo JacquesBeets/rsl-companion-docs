@@ -33,15 +33,17 @@ version has been downloaded and is waiting for a restart.
 
 | Tab | What it's for |
 | --- | --- |
-| **Shard Tracker** | Live pull tracking with mercy counters. [Guide](../../guides/shards/) |
-| **Heroes** | Your roster, hero detail, stats, gear and relics. [Guide](../../guides/heroes/) |
+| **Shard Tracker** | Live pull tracking with mercy gauges. [Guide](../../guides/shards/) |
+| **Heroes** | Your roster, with stats, gear, relics and builds. [Guide](../../guides/heroes/) |
 | **Artifacts** | Your full gear and accessory inventory, with filters. [Guide](../../guides/artifacts/) |
-| **Team Builder** | Optimize several heroes at once from one gear pool. [Guide](../../guides/teams/) |
-| **Manual Farm** | Campaign, dungeon, Doom Tower and Arena runs. [Guide](../../guides/farm/) |
-| **Daily Routine** | Chain your dailies into a single run. [Guide](../../guides/daily/) |
-| **PVE Records** | A history of battles it has recorded. [Guide](../../guides/pve-records/) |
+| **Team Builder** | Save named teams into folders for the automations to use. [Guide](../../guides/teams/) |
+| **Manual Farm** | Campaign food levelling and dungeon loot runs. [Guide](../../guides/farm/) |
+| **Daily Routine** | Doom Tower, Arena and the rest — individually or chained. [Guide](../../guides/daily/) |
+| **PVE Records** | Every battle it recorded, with the gear used. [Guide](../../guides/pve-records/) |
 | **Sell Files** | Import, edit and apply `.hsf` sell files. [Guide](../../guides/sellfiles/) |
-| **Settings** | App preferences, including CPU vs GPU for the optimizer. |
+| **Settings** | Machine-wide preferences — currently CPU vs GPU for the optimizer. |
+
+![A champion's detail page in the dashboard](../../../assets/screenshots/hero-detail.jpg)
 
 The gear optimizer isn't its own tab — it lives inside a hero's detail page, under
 **Heroes**. See the [Gear optimizer guide](../../guides/optimizer/).

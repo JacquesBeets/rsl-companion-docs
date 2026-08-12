@@ -1,51 +1,69 @@
 ---
 title: Manual Farm
-description: Run campaign stages, dungeons, Doom Tower and Arena from the dashboard.
+description: Auto-level a batch of food champions on campaign, or loot-farm a dungeon with a fixed team.
 ---
 
-**Manual Farm** starts and supervises in-game runs. You choose the content and the team,
-it drives the game and watches the result.
+**Manual Farm** does two jobs: auto-level a batch of food champions on a campaign stage,
+or loot-farm a dungeon with a fixed team.
+
+Doom Tower, Arena and the boss farms aren't here — those live in
+[Daily Routine](../daily/).
+
+![The Manual Farm tab, set up for a campaign food run](../../../assets/screenshots/manual-farm.jpg)
 
 Everything here needs **Raid running with the in-game mod installed**.
 
-## What it can run
+## Choose your content
 
-- **Campaign** — stage farming, including food-champion runs at a chosen rank and level cap.
-- **Dungeons** — keeps and boss dungeons.
-- **Doom Tower** — auto-climbing, tracking your cleared floors and resuming from the right one.
-- **Arena** — Classic and 3v3 battles.
+The **Content** switch at the top picks between **Campaign** and **Dungeon**.
 
-## Before you start
+### Campaign
 
-**Gear the team first.** Farming applies the team as it stands — it doesn't optimize for
-you. Build the team with the [optimizer](../optimizer/) or [Team Builder](../teams/), then
-farm with it.
+Pick **Difficulty**, **Chapter** and **Stage**.
 
-**Clear anything waiting in-game.** An unclaimed battle result or an open dialog blocks
-automation from starting. If a run refuses to begin, look at Raid — something usually needs
-dismissing.
+The app notes the usual trade-off inline: *12-3 is the classic cheap/fast XP run; 12-6
+gives more XP per battle but costs more energy.*
 
-## While it runs
+### Dungeon
 
-Progress is reported in the dashboard. The Companion watches for real completion in-game
-rather than assuming a run worked, and stops on a loss rather than throwing more energy at
-a fight your team can't win.
+Loot-farms a chosen dungeon with a fixed team, rather than levelling food.
 
-**Leave the game alone while a run is in progress.** Clicking around in Raid while
-automation is driving it is the most reliable way to derail a run.
+## Carries and food
+
+**Carries (farmers)** are the champions doing the actual killing — pick up to four. Every
+carry slot you use is one fewer food slot, and the app shows the split as you go
+(*4 food slots (5 - 1 carries)*).
+
+**Food queue** is the batch being levelled. Pick fodder from the cards on the right and
+they drop into the queue; drag to reorder, and **Clear all** empties it.
+
+The fodder panel filters by star rating and by where the champion lives — **All**,
+**Collection**, **Vault**, **Reserve** — and **Auto-fill** populates the queue for you.
+
+:::tip[Food is capped by stars]
+A champion's level cap is ten times its star rating, so 2★ food tops out at level 20 and
+4★ at 40. The queue respects that — a piece of food leaves the queue when it hits its own
+cap, not some fixed number.
+:::
 
 ## Energy
 
-Runs stop when you're out of energy. Refill prompts are handled where they appear, but
-spending gems is a decision — check the settings before starting something long.
+**Auto-refill energy when low** keeps a run going. The refill source is a dropdown —
+*Free pods first, then gems* is the default — and **Max gem refills / run** caps the spend.
 
-## One at a time
+Gem cost rises with each refill in a day, so the cap is the setting to check before
+starting something long. Free pods are unlimited and don't count against it.
 
-Automations run **sequentially**. Each finishes and is verified before the next starts.
-Cancelling stops the Companion from starting anything further; it does not reach into a
-battle that's already running in-game and stop it.
+## Running
+
+**Start**, top right, kicks it off; the badge next to it shows the current state (**Idle**
+when nothing is running).
+
+Leave the game alone while a run is in progress — clicking around inside Raid while
+automation is driving it is the most reliable way to derail a run.
 
 ## Related
 
-- [Daily Routine](../daily/) — chain the whole set into one run.
+- [Daily Routine](../daily/) — Doom Tower, Arena and the rest, chained into one run.
+- [Team Builder](../teams/) — the saved teams these runs use.
 - [PVE Records](../pve-records/) — what actually happened.
