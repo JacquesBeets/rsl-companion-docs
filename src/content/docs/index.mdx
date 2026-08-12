@@ -1,0 +1,50 @@
+---
+title: RSL Companion
+description: "Guides, setup help and troubleshooting for RSL Companion — the gear optimizer and automation companion for Raid: Shadow Legends."
+template: splash
+hero:
+  tagline: Read your real account, find gear you'd never have found by hand, and let the boring parts run themselves.
+  image:
+    file: ../../assets/logo.svg
+  actions:
+    - text: Install it
+      link: start/install/
+      icon: right-arrow
+    - text: Download latest
+      link: https://github.com/JacquesBeets/rsl-companion-releases/releases/latest
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## New here?
+
+<CardGrid>
+	<Card title="Install in five minutes" icon="rocket">
+		Download the installer, approve one admin prompt, install the in-game mod.
+		[Start here](start/install/).
+	</Card>
+	<Card title="Your inventory looks empty" icon="warning">
+		That's expected on a fresh install — nothing is wrong.
+		[Here's how to fill it](start/first-sync/).
+	</Card>
+</CardGrid>
+
+## Guides
+
+<CardGrid>
+	<LinkCard title="Gear optimizer" description="Find the best gear for one hero — goals, sets, glyphs and Damage mode." href="guides/optimizer/" />
+	<LinkCard title="Team Builder" description="Optimize several heroes at once out of one shared gear pool." href="guides/teams/" />
+	<LinkCard title="Manual Farm" description="Campaign, dungeons, Doom Tower and Arena runs." href="guides/farm/" />
+	<LinkCard title="Sell Files" description="Import a .hsf file, review what it would sell, then sell safely." href="guides/sellfiles/" />
+	<LinkCard title="Shard Tracker" description="Live pull tracking with mercy counters." href="guides/shards/" />
+	<LinkCard title="Daily Routine" description="Chain your dailies into one run." href="guides/daily/" />
+</CardGrid>
+
+## Something's wrong
+
+<CardGrid>
+	<LinkCard title="Troubleshooting" description="Every banner and error the app can show, and how to clear it." href="help/troubleshooting/" />
+	<LinkCard title="FAQ" description="Is it safe? Where's my data? Can I run two accounts?" href="help/faq/" />
+</CardGrid>

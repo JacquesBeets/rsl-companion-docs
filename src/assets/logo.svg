@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" role="img" aria-label="RSL Companion">
+  <path d="M16 2.5 27 7v9.2c0 6.6-4.4 11.6-11 13.3-6.6-1.7-11-6.7-11-13.3V7L16 2.5Z"
+        fill="#1e1833" stroke="#c4a84f" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M16 9.5 18.1 14l4.9.5-3.7 3.3 1.1 4.8-4.4-2.5-4.4 2.5 1.1-4.8L9 14.5l4.9-.5L16 9.5Z"
+        fill="#e8d48b"/>
+</svg>

@@ -1,0 +1,56 @@
+/* RSL Companion brand palette.
+   Pulled from the dashboard's own chrome: burnished gold (#c4a84f / #e8d48b)
+   on a deep violet-black ground (#1a1230 / #1e1833). Starlight is dark-first,
+   so :root is the dark theme and [data-theme='light'] overrides it. */
+
+:root {
+	--sl-color-accent-low: #2b2145;
+	--sl-color-accent: #a8863a;
+	--sl-color-accent-high: #e8d48b;
+
+	--sl-color-white: #f5f1e6;
+	--sl-color-gray-1: #e6dfd0;
+	--sl-color-gray-2: #c3bbaa;
+	--sl-color-gray-3: #948c7e;
+	--sl-color-gray-4: #5d5768;
+	--sl-color-gray-5: #3a3350;
+	--sl-color-gray-6: #241d3c;
+	--sl-color-black: #17102b;
+
+	--sl-color-bg-nav: #1a1230;
+	--sl-color-bg-sidebar: #1a1230;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #ece2c8;
+	--sl-color-accent: #8a6d21;
+	--sl-color-accent-high: #4a3a12;
+
+	--sl-color-white: #1c1633;
+	--sl-color-gray-1: #2b2447;
+	--sl-color-gray-2: #4a4468;
+	--sl-color-gray-3: #6f6889;
+	--sl-color-gray-4: #9a94ae;
+	--sl-color-gray-5: #d3cfdd;
+	--sl-color-gray-6: #eceaf1;
+	--sl-color-gray-7: #f6f5f9;
+	--sl-color-black: #ffffff;
+}
+
+/* The splash hero's title reads better tightened up. */
+.hero h1 {
+	letter-spacing: -0.02em;
+}
+
+/* Keyboard / UI-label runs appear constantly in these guides — make them
+   read as interface, not as code. */
+kbd {
+	background: var(--sl-color-gray-6);
+	border: 1px solid var(--sl-color-gray-5);
+	border-bottom-width: 2px;
+	border-radius: 4px;
+	padding: 0.1em 0.45em;
+	font-size: 0.85em;
+	font-family: var(--sl-font-system-mono);
+	white-space: nowrap;
+}
