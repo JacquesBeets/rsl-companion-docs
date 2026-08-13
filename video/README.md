@@ -44,10 +44,42 @@ All free:
 
 | Job | Tool | Note |
 | --- | --- | --- |
-| Screen recording | [OBS Studio](https://obsproject.com) | Record a **Window Capture** of the dashboard, not the full screen |
-| Editing | [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Free tier is more than enough; heavier install |
-| Editing, lighter | [Shotcut](https://shotcut.org) | Faster to learn, fine for cuts-and-audio work |
+| Screen recording | [OBS Studio](https://obsproject.com) | `winget install OBSProject.OBSStudio` |
+| Editing | [Shotcut](https://shotcut.org) | `winget install Meltytech.Shotcut` — you're only cutting clips over pre-rendered audio, so Resolve's power is wasted weight |
 | Voice | `edge-tts` | See below |
+
+### OBS: two things that will waste an evening
+
+Both follow from how this particular app works, and both present as *"OBS records a
+black rectangle"* with no error explaining why.
+
+**Run OBS as administrator.** RSL Companion self-elevates and Raid runs elevated, and a
+normal-privilege OBS cannot capture an elevated window. Make it permanent: right-click
+the shortcut → Properties → Compatibility → *Run this program as an administrator*.
+
+**Set Capture Method to "Windows 10 (1903 and up)".** The dashboard is a WebView2
+window, which is Chromium, and the older BitBlt method captures Chromium as black. Same
+fix if the Raid window comes up black.
+
+### OBS settings for this video
+
+- **Window Capture, not Display Capture** — your taskbar, notifications and second
+  monitor never leak into frame.
+- **Base and output resolution 1600×1000**, matching the window size the script assumes
+  and the docs screenshots.
+- **30 fps.** It's a static UI, not gameplay. Halves the file sizes.
+- **Record to MKV, not MP4.** A crash mid-recording leaves an MP4 corrupt and
+  unrecoverable; MKV survives. File → *Remux Recordings* converts to MP4 afterwards in
+  seconds.
+- **Make the cursor obvious** — Settings → Accessibility → Mouse pointer → bump the size
+  and give it a colour. On a UI this dense, viewers lose a default pointer constantly.
+
+### What won't work
+
+**Xbox Game Bar** (<kbd>Win</kbd>+<kbd>G</kbd>) is already on Windows and is fine for
+the per-feature sections, but it cannot record File Explorer, the desktop, or dialogs —
+which rules out section 02, where you need the browser, the download, the SmartScreen
+box and the installer.
 
 ## Voice
 
