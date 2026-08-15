@@ -12,7 +12,7 @@ It reads your real account, so it knows every champion and every piece of gear y
 
 It finds gear combinations you would never find by hand, using your whole collection at once.
 
-And it runs the boring parts for you. Doom Tower, Arena, dungeon keys, food levelling.
+And it runs the boring parts for you. Doom Tower, Arena, dungeon key runs, and much more.
 
 In this video I'll walk through every section of the app, starting from a clean install. If you already have it running, the chapter markers below will get you where you need to go.
 

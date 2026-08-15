@@ -6,16 +6,41 @@ own voice: a narration script per section, and a renderer that turns it into aud
 ```
 video/
   narration/     one .txt per section — cue lines (#) + the spoken prose
-  render.ps1     narration -> out/*.mp3 + out/*.srt
+  render.ps1     entry point (thin wrapper)
+  render.py      does the work; requests better audio than the CLI can
   out/           generated (gitignored)
 ```
+
+## Audio quality
+
+The `edge-tts` **CLI hardcodes 48 kbps mono MP3**, and at that bitrate the encoder
+can't resolve high frequencies — sibilants smear into an audible hiss. That's why
+`render.py` exists: it rewrites the request at the websocket layer to ask for
+**96 kbps** instead, which halves the artifacts.
+
+Probed 2026-08-12, only two formats are accepted:
+
+| Format | Result |
+| --- | --- |
+| `audio-24khz-48kbitrate-mono-mp3` | works — the CLI default |
+| `audio-24khz-96kbitrate-mono-mp3` | works — **what we use** |
+| 48 kHz variants, 160 kbps, PCM, Opus | all rejected (`NoAudioReceived`) |
+
+So 24 kHz is a hard ceiling: audio bandwidth stops at 12 kHz and the voice will
+never sound truly airy. If that ever isn't good enough, the fix is a different
+engine — [Kokoro](https://github.com/hexgrad/kokoro) or
+[Piper](https://github.com/rhasspy/piper) run locally with no bitrate ceiling —
+not more tuning here.
+
+The patch lives in `render.py` rather than in `site-packages` deliberately, so
+`pip install -U edge-tts` can't silently drop you back to 48 kbps.
 
 ## The workflow
 
 **1. Render the audio first.** Do this before recording anything.
 
 ```powershell
-pip install edge-tts        # once
+pip install edge-tts        # once — brings aiohttp with it
 cd video
 .\render.ps1
 ```
